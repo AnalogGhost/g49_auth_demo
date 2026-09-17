@@ -18,11 +18,11 @@
   },
   "homepage": "https://github.com/ghost-/g49_auth_demo#readme",
   "dependencies": {
-    "bcrypt": "^1.0.2",
+    "bcrypt": "^5.1.1",
     "body-parser": "^1.17.2",
     "cookie-parser": "^1.4.3",
     "dotenv": "^4.0.0",
     "express": "^4.15.3",
-    "jsonwebtoken": "^7.4.1"
+    "jsonwebtoken": "^9.0.2"
   }
 }
